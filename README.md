@@ -18,7 +18,8 @@ Welcome to my Github! I am a programmer with a passion for building <strong>incl
 </p>
 <p align="center">
   Feel free to explore my repositories or get in touch!
-
+</p>
+</p align="center">
   Instagram: t1matoo
 </p>
 
